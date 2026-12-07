@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eksplorasi Mobilitas Sosial - IPS Kelas 8</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HALAMAN PEMBUKA -->
+  <section id="welcome-screen" class="welcome-wrap">
+    <div class="welcome-card">
+      <div class="welcome-info">
+        <span class="tag-pill">IPS KELAS VIII • KURIKULUM MERDEKA (FASE D)</span>
+        <h1>Eksplorasi Mobilitas Sosial</h1>
+        <p>Pelajari dinamika perubahan status sosial di masyarakat melalui materi visual, latihan interaktif, permainan detektif sosial, dan kuis evaluasi otomatis.</p>
+        <div class="cp-box">
+          <strong><i class="fa-solid fa-bullseye"></i> Capaian Pembelajaran:</strong>
+          <p>Peserta didik mampu mendeskripsikan bentuk-bentuk mobilitas sosial yang ada di masyarakat.</p>
+        </div>
+      </div>
+
+      <form id="login-form" class="login-box">
+        <h3><i class="fa-solid fa-user-graduate"></i> Masuk Ruang Belajar</h3>
+        <div class="field">
+          <label for="inp-name">Nama Lengkap Peserta Didik</label>
+          <input type="text" id="inp-name" placeholder="Ketik nama lengkapmu..." required />
+        </div>
+        <div class="field">
+          <label for="inp-class">Kelas</label>
+          <select id="inp-class" required>
+            <option value="">-- Pilih Kelas --</option>
+            <option value="VIII-A">VIII-A</option>
+            <option value="VIII-B">VIII-B</option>
+            <option value="VIII-C">VIII-C</option>
+            <option value="VIII-D">VIII-D</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-orange btn-full">
+          <i class="fa-solid fa-rocket"></i> MULAI BELAJAR
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- APLIKASI UTAMA -->
+  <div id="app-shell" class="app-shell hidden">
+    <!-- Header Mobile -->
+    <header class="topbar-mobile">
+      <button id="btn-menu" class="menu-btn"><i class="fa-solid fa-bars"></i></button>
+      <strong>Mobilitas Sosial VIII</strong>
+      <span id="badge-stars" class="star-pill">0 ⭐</span>
+    </header>
+
+    <!-- Sidebar Navigasi -->
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-top">
+        <div class="logo-area">
+          <i class="fa-solid fa-stairs"></i>
+          <div>
+            <h2>IPS Kelas VIII</h2>
+            <small>Mobilitas Sosial</small>
+          </div>
+        </div>
+        <button id="btn-close-menu" class="menu-btn mobile-only"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <div class="user-card">
+        <i class="fa-solid fa-circle-user"></i>
+        <div>
+          <strong id="user-name-label">Siswa</strong>
+          <small id="user-class-label">Kelas VIII</small>
+        </div>
+      </div>
+
+      <nav class="nav-list">
+        <button class="nav-btn active" data-page="tujuan"><i class="fa-solid fa-bullseye"></i> Tujuan Belajar</button>
+        <button class="nav-btn" data-page="materi"><i class="fa-solid fa-book-open"></i> Materi Interaktif</button>
+        <button class="nav-btn" data-page="aktivitas"><i class="fa-solid fa-puzzle-piece"></i> Latihan Analisis</button>
+        <button class="nav-btn" data-page="game"><i class="fa-solid fa-gamepad"></i> Misi Detektif Sosial</button>
+        <button class="nav-btn" data-page="kuis"><i class="fa-solid fa-file-pen"></i> Kuis Evaluasi</button>
+        <button class="nav-btn" data-page="refleksi"><i class="fa-solid fa-lightbulb"></i> Refleksi & Kirim</button>
+        <button class="nav-btn" data-page="rekap"><i class="fa-solid fa-table"></i> Rekap Nilai Kelas</button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <a id="link-gdocs" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-full">
+          <i class="fa-solid fa-file-lines"></i> Bahan Ajar (Google Docs)
+        </a>
+        <button id="btn-switch-user" class="btn-link">Ganti Akun Siswa</button>
+      </div>
+    </aside>
+
+    <!-- Konten Halaman -->
+    <main class="main-area">
+      <!-- 1. TUJUAN PEMBELAJARAN -->
+      <section id="page-tujuan" class="page active">
+        <div class="page-head">
+          <h2>Capaian & Tujuan Pembelajaran</h2>
+          <p>Pahami target kompetensi yang akan kamu kuasai pada pertemuan ini.</p>
+        </div>
+        <div class="card card-blue mb-16">
+          <h3>Capaian Pembelajaran (Fase D)</h3>
+          <p>Peserta didik mampu mendeskripsikan bentuk-bentuk mobilitas sosial yang ada di masyarakat.</p>
+        </div>
+        <div class="card">
+          <h3>Alur Tujuan Pembelajaran</h3>
+          <ul class="check-list">
+            <li><i class="fa-solid fa-circle-check"></i> Menjelaskan pengertian mobilitas sosial secara tepat.</li>
+            <li><i class="fa-solid fa-circle-check"></i> Membedakan mobilitas vertikal naik (<em>social climbing</em>), vertikal turun (<em>social sinking</em>), dan horizontal.</li>
+            <li><i class="fa-solid fa-circle-check"></i> Mengidentifikasi mobilitas antargenerasi dan intragenerasi.</li>
+            <li><i class="fa-solid fa-circle-check"></i> Menganalisis faktor pendorong, penghambat, saluran, serta dampak mobilitas sosial dalam kehidupan sehari-hari.</li>
+          </ul>
+          <div class="mt-20 flex-between">
+            <a id="link-gdocs-2" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              <i class="fa-solid fa-book"></i> Buka Modul Google Docs
+            </a>
+            <button class="btn btn-blue" onclick="goPage('materi')">Mulai Materi <i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. MATERI INTERAKTIF -->
+      <section id="page-materi" class="page">
+        <div class="page-head">
+          <h2>Materi Interaktif Mobilitas Sosial</h2>
+          <p>Pilih topik di bawah ini untuk membaca konsep, diagram visual, dan contoh nyatanya.</p>
+        </div>
+        <div id="materi-tabs" class="tab-bar"></div>
+        <div id="materi-content" class="card"></div>
+        <div class="mt-20 flex-between">
+          <button class="btn btn-outline" onclick="goPage('tujuan')"><i class="fa-solid fa-arrow-left"></i> Tujuan</button>
+          <button class="btn btn-blue" onclick="goPage('aktivitas')">Lanjut Latihan <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </section>
+
+      <!-- 3. LATIHAN ANALISIS INTERAKTIF -->
+      <section id="page-aktivitas" class="page">
+        <div class="page-head">
+          <h2>Latihan Analisis Kasus</h2>
+          <p>Klasifikasikan peristiwa berikut ke dalam bentuk mobilitas sosial yang tepat.</p>
+        </div>
+        <div class="card">
+          <div class="field">
+            <label>1. Seorang guru IPS diangkat menjadi Kepala Sekolah SMP.</label>
+            <select id="lat-1">
+              <option value="">-- Pilih Jawaban --</option>
+              <option value="climbing">Vertikal Naik (Social Climbing)</option>
+              <option value="sinking">Vertikal Turun (Social Sinking)</option>
+              <option value="horizontal">Mobilitas Horizontal</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>2. Dokter puskesmas pindah tugas ke puskesmas kecamatan lain dengan jabatan yang sama.</label>
+            <select id="lat-2">
+              <option value="">-- Pilih Jawaban --</option>
+              <option value="climbing">Vertikal Naik (Social Climbing)</option>
+              <option value="sinking">Vertikal Turun (Social Sinking)</option>
+              <option value="horizontal">Mobilitas Horizontal</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>3. Pengusaha properti bangkrut akibat terlilit utang hingga kehilangan seluruh asetnya.</label>
+            <select id="lat-3">
+              <option value="">-- Pilih Jawaban --</option>
+              <option value="climbing">Vertikal Naik (Social Climbing)</option>
+              <option value="sinking">Vertikal Turun (Social Sinking)</option>
+              <option value="horizontal">Mobilitas Horizontal</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>4. Kakeknya buruh tani, ayahnya pedagang kecil, dan anaknya berhasil menjadi dokter spesialis.</label>
+            <select id="lat-4">
+              <option value="">-- Pilih Jawaban --</option>
+              <option value="antargenerasi">Mobilitas Antargenerasi Naik</option>
+              <option value="intragenerasi">Mobilitas Intragenerasi Turun</option>
+              <option value="horizontal">Mobilitas Horizontal</option>
+            </select>
+          </div>
+          <button class="btn btn-orange" onclick="checkPractice()">Periksa Jawaban</button>
+          <div id="lat-feedback" class="mt-16"></div>
+        </div>
+        <div class="mt-20 flex-between">
+          <button class="btn btn-outline" onclick="goPage('materi')"><i class="fa-solid fa-arrow-left"></i> Materi</button>
+          <button class="btn btn-blue" onclick="goPage('game')">Mainkan Misi Detektif <i class="fa-solid fa-gamepad"></i></button>
+        </div>
+      </section>
+
+      <!-- 4. MINI-GAME MISI DETEKTIF SOSIAL -->
+      <section id="page-game" class="page">
+        <div class="page-head">
+          <h2>Misi Detektif Mobilitas Sosial</h2>
+          <p>Pecahkan 5 kasus cepat untuk mengumpulkan 5 Bintang ⭐!</p>
+        </div>
+        <div id="game-box" class="card"></div>
+        <div class="mt-20 flex-between">
+          <button class="btn btn-outline" onclick="goPage('aktivitas')"><i class="fa-solid fa-arrow-left"></i> Latihan</button>
+          <button class="btn btn-blue" onclick="goPage('kuis')">Lanjut Kuis Evaluasi <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </section>
+
+      <!-- 5. KUIS EVALUASI (10 SOAL) -->
+      <section id="page-kuis" class="page">
+        <div class="page-head">
+          <h2>Kuis Evaluasi (10 Soal Pilihan Ganda)</h2>
+          <p>Jawab semua soal dengan teliti. Nilai dan pembahasan muncul otomatis setelah selesai.</p>
+        </div>
+        <form id="quiz-form"></form>
+        <div id="quiz-summary" class="hidden"></div>
+        <div class="mt-20 flex-between">
+          <button class="btn btn-outline" onclick="goPage('game')"><i class="fa-solid fa-arrow-left"></i> Misi Game</button>
+          <button class="btn btn-blue" onclick="goPage('refleksi')">Lanjut Refleksi <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </section>
+
+      <!-- 6. REFLEKSI & KIRIM KE SPREADSHEET -->
+      <section id="page-refleksi" class="page">
+        <div class="page-head">
+          <h2>Refleksi Pembelajaran</h2>
+          <p>Tuliskan refleksimu dan kirimkan hasil belajar ke Google Spreadsheet guru.</p>
+        </div>
+        <form id="reflection-form" class="card">
+          <div class="field">
+            <label for="ref-q1">1. Apa perbedaan utama antara mobilitas sosial horizontal dan vertikal?</label>
+            <textarea id="ref-q1" rows="3" placeholder="Tuliskan jawabanmu..." required></textarea>
+          </div>
+          <div class="field">
+            <label for="ref-q2">2. Sebutkan satu contoh mobilitas sosial yang pernah kamu amati di lingkungan sekitarmu!</label>
+            <textarea id="ref-q2" rows="3" placeholder="Tuliskan contoh nyatanya..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-orange btn-full">
+            <i class="fa-solid fa-cloud-arrow-up"></i> Simpan & Kirim Hasil ke Google Spreadsheet
+          </button>
+          <div id="sync-msg" class="mt-16"></div>
+        </form>
+      </section>
+
+      <!-- 7. REKAP NILAI KELAS -->
+      <section id="page-rekap" class="page">
+        <div class="page-head">
+          <h2>Rekap Hasil Belajar Peserta Didik</h2>
+          <p>Data tersinkronisasi dengan Google Spreadsheet guru.</p>
+        </div>
+        <div class="card mb-16 flex-wrap gap-10">
+          <button id="btn-refresh-recap" class="btn btn-blue"><i class="fa-solid fa-rotate"></i> Muat Rekap Terbaru</button>
+          <button id="btn-download-csv" class="btn btn-orange"><i class="fa-solid fa-download"></i> Unduh CSV</button>
+          <a id="link-gsheet" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            <i class="fa-solid fa-table"></i> Buka Google Spreadsheet
+          </a>
+        </div>
+        <div class="card table-wrap">
+          <table class="recap-table">
+            <thead>
+              <tr>
+                <th>No</th>
+                <th>Waktu</th>
+                <th>Nama Siswa</th>
+                <th>Kelas</th>
+                <th>Skor Kuis</th>
+                <th>Bintang Game</th>
+                <th>Kategori</th>
+                <th>Refleksi</th>
+              </tr>
+            </thead>
+            <tbody id="recap-body">
+              <tr><td colspan="8" style="text-align:center;">Klik <strong>Muat Rekap Terbaru</strong> untuk melihat data.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
